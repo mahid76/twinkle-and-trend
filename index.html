@@ -95,28 +95,16 @@
 			crossorigin
 		/>
 
-		<!-- ✅ LCP Banner preload — URLs EXACTLY match clImg(SLIDES[0].src, {width:N, quality:"auto"})
-		     clImg strips existing transforms (q_auto/f_auto) then rebuilds: f_webp,q_auto,w_{N}
-		     href = clImg(src, {width:1200}) = middle width (OptimizedImage default src)
-		     imagesrcset = clSrcSet(src, [768,1200,1920], "auto") exact output
-		     imagesizes = SIZES.banner = "100vw"
-		     All 3 must match img tag exactly → browser gets cache hit = "discoverable" ✅ -->
+		<!-- Preload the first local banner so the LCP image starts immediately. -->
 		<link
 			rel="preload"
 			as="image"
-			href="https://res.cloudinary.com/dltlnoi9z/image/upload/f_webp,q_auto,w_1200/v1776624340/banner01_zmtlth.jpg"
-			imagesrcset="
-				https://res.cloudinary.com/dltlnoi9z/image/upload/f_webp,q_auto,w_768/v1776624340/banner01_zmtlth.jpg 768w,
-				https://res.cloudinary.com/dltlnoi9z/image/upload/f_webp,q_auto,w_1200/v1776624340/banner01_zmtlth.jpg 1200w,
-				https://res.cloudinary.com/dltlnoi9z/image/upload/f_webp,q_auto,w_1920/v1776624340/banner01_zmtlth.jpg 1920w
-			"
-			imagesizes="100vw"
+			href="/images/banner01_jxboem.webp"
 			fetchpriority="high"
 		/>
 
-		<!-- Firebase + Cloudinary preconnect -->
+		<!-- Firebase preconnect -->
 		<link rel="dns-prefetch" href="https://firestore.googleapis.com" />
-		<link rel="preconnect" href="https://res.cloudinary.com" crossorigin />
 		<link
 			rel="preconnect"
 			href="https://identitytoolkit.googleapis.com"

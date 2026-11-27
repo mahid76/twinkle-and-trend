@@ -9,7 +9,6 @@ import { Link } from "react-router-dom";
 import { useCart } from "../../context/CartContext";
 import { useWishlist } from "../../context/WishlistContext";
 import { getBestSellers } from "../../data/products";
-import { clImg, clSrcSet } from "../../utils/cloudinaryImage";
 
 // matchMedia = CSS query, zero layout reflow
 const getSlidesPerView = () => {
@@ -167,16 +166,7 @@ const BestSellingProducts = () => {
 												onContextMenu={(e) => e.preventDefault()}
 											>
 												<img
-													src={clImg(product.image, {
-														width: 400,
-														quality: "auto:eco",
-													})}
-													srcSet={clSrcSet(
-														product.image,
-														[300, 500, 700],
-														"auto:eco",
-													)}
-													sizes="(max-width: 640px) 45vw, (max-width: 1024px) 45vw, (max-width: 1280px) 30vw, 22vw"
+													src={product.image}
 													alt={product.name}
 													loading="eager"
 													fetchPriority="high"
@@ -188,14 +178,6 @@ const BestSellingProducts = () => {
 													height="500"
 													className="aspect-[4/5] object-cover w-full select-none transition-transform duration-500 hover:scale-105"
 												/>
-												<div
-													className="absolute inset-0 flex items-center justify-center pointer-events-none"
-													aria-hidden="true"
-												>
-													<p className="text-[#D15F93] text-sm sm:text-xl font-bold opacity-30 rotate-[-20deg]">
-														Twinkle and Trend BD
-													</p>
-												</div>
 											</div>
 
 											{/* Wishlist */}

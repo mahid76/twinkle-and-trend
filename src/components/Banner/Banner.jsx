@@ -1,23 +1,20 @@
 import { useCallback, useEffect, useState } from "react";
-import OptimizedImage, { SIZES, WIDTHS } from "../ui/OptimizedImage";
+import OptimizedImage from "../ui/OptimizedImage";
 
-// ⚠️  If you change SLIDES[0].src you MUST also update the
-//     <link rel="preload"> href + imagesrcset in index.html
-//     so the browser reuses the prefetched response.
 const SLIDES = [
 	{
 		id: 1,
-		src: "https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776882223/banner01_jxboem.jpg",
+		src: "/images/banner01_jxboem.webp",
 		alt: "Twinkle and Trend BD — ট্রেন্ডি ফ্যাশন ও খেলনার অনলাইন শপ",
 	},
 	{
 		id: 2,
-		src: "https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776624339/banner02_dwqbyt.jpg",
+		src: "/images/banner02_dwqbyt.webp",
 		alt: "Twinkle and Trend BD — বিশেষ অফার ও নতুন কালেকশন",
 	},
 	{
 		id: 3,
-		src: "https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776624340/banner03_fro9sz.jpg",
+		src: "/images/banner03_fro9sz.webp",
 		alt: "Twinkle and Trend BD — সেরা দামে কিনুন",
 	},
 ];
@@ -65,21 +62,10 @@ const BannerSlider = () => {
 							alt={slide.alt}
 							priority={index === 0}
 							aspectRatio="16/9"
-							widths={WIDTHS.banner}
-							sizes={SIZES.banner}
 							wrapClass="w-full h-full"
 							className="object-cover select-none"
 						/>
 
-						<div
-							className="absolute bottom-2 right-2 md:bottom-4 md:right-4
-                bg-black/70 text-white text-[8px] md:text-xs
-                px-2 md:px-3 py-0.5 md:py-1.5 rounded
-                select-none pointer-events-none"
-							aria-hidden="true"
-						>
-							© Twinkle and Trend BD
-						</div>
 					</div>
 				))}
 			</div>

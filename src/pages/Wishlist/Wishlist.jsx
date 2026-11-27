@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import Container from "../../components/layout/Container";
 import { useCart } from "../../context/CartContext";
 import { useWishlist } from "../../context/WishlistContext";
-import { clImg, clSrcSet } from "../../utils/cloudinaryImage";
 
 const Wishlist = () => {
 	const { wishlistItems, removeFromWishlist } = useWishlist();
@@ -50,9 +49,7 @@ const Wishlist = () => {
 								<Link to={`/products/${item.productId}`}>
 									<div className="aspect-4/5 overflow-hidden">
 										<img
-											src={clImg(item.image, 400)}
-											srcSet={clSrcSet(item.image, [400, 700])}
-											sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+											src={item.image}
 											alt={item.name}
 											loading="lazy"
 											decoding="async"

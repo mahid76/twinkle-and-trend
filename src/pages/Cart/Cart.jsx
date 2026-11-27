@@ -3,7 +3,6 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import Container from "../../components/layout/Container";
 import { useCart } from "../../context/CartContext";
-import { clImg } from "../../utils/cloudinaryImage";
 
 const DELIVERY_CHARGES = {
   inside: 60,
@@ -150,9 +149,8 @@ Please confirm my order!
               >
                 <Link to={`/products/${item.productId}`} className="flex-shrink-0">
                   <div className="w-16 h-20 sm:w-20 sm:h-24 rounded-lg overflow-hidden bg-gray-100">
-                    {/* Cart thumbnail — small size, w_160 is more than enough */}
                     <img
-                      src={clImg(item.image, 160)}
+                      src={item.image}
                       alt={item.name}
                       loading="lazy"
                       decoding="async"

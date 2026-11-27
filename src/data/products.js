@@ -10,18 +10,18 @@ export const products = [
 		offerPrice: 2499,
 		category: "catBag",
 		image:
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776520252/premium-cat-bag01_a4j8q4.jpg", // ← main thumbnail
+			"/images/premium-cat-bag01_a4j8q4.webp", // ← main thumbnail
 		images: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776520252/premium-cat-bag01_a4j8q4.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776520252/premium-cat-bag02_g8p7ae.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776520252/premium-cat-bag03_k41etr.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776520252/premium-cat-bag04_rdchah.jpg",
+			"/images/premium-cat-bag01_a4j8q4.webp",
+			"/images/premium-cat-bag02_g8p7ae.webp",
+			"/images/premium-cat-bag03_k41etr.webp",
+			"/images/premium-cat-bag04_rdchah.webp",
 		],
 		hdImages: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776520252/premium-cat-bag01_a4j8q4.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776520252/premium-cat-bag02_g8p7ae.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776520252/premium-cat-bag03_k41etr.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776520252/premium-cat-bag04_rdchah.jpg",
+			"/images/premium-cat-bag01_a4j8q4.webp",
+			"/images/premium-cat-bag02_g8p7ae.webp",
+			"/images/premium-cat-bag03_k41etr.webp",
+			"/images/premium-cat-bag04_rdchah.webp",
 		],
 		rating: 4.6,
 		stock: 20,
@@ -99,16 +99,16 @@ export const products = [
 		offerPrice: 3499,
 		category: "catBag",
 		image:
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776523211/premium-cat-bag06_ojfp3t.jpg", // ← main thumbnail
+			"/images/premium-cat-bag06_ojfp3t.webp", // ← main thumbnail
 		images: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776523211/premium-cat-bag06_ojfp3t.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776523210/premium-cat-bag05_ifiqak.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776523211/premium-cat-bag07_m3sgsv.jpg",
+			"/images/premium-cat-bag06_ojfp3t.webp",
+			"/images/premium-cat-bag05_ifiqak.webp",
+			"/images/premium-cat-bag07_m3sgsv.webp",
 		],
 		hdImages: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776523211/premium-cat-bag06_ojfp3t.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776523210/premium-cat-bag05_ifiqak.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776523211/premium-cat-bag07_m3sgsv.jpg",
+			"/images/premium-cat-bag06_ojfp3t.webp",
+			"/images/premium-cat-bag05_ifiqak.webp",
+			"/images/premium-cat-bag07_m3sgsv.webp",
 		],
 		rating: 4.6,
 		stock: 20,
@@ -183,16 +183,16 @@ export const products = [
 		offerPrice: 3499,
 		category: "catBag",
 		image:
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776523210/premium-cat-bag05_ifiqak.jpg", // ← main thumbnail
+			"/images/premium-cat-bag05_ifiqak.webp", // ← main thumbnail
 		images: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776523210/premium-cat-bag05_ifiqak.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776523210/premium-cat-bag05_ifiqak.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776523211/premium-cat-bag07_m3sgsv.jpg",
+			"/images/premium-cat-bag05_ifiqak.webp",
+			"/images/premium-cat-bag05_ifiqak.webp",
+			"/images/premium-cat-bag07_m3sgsv.webp",
 		],
 		hdImages: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776523210/premium-cat-bag05_ifiqak.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776523210/premium-cat-bag05_ifiqak.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776523211/premium-cat-bag07_m3sgsv.jpg",
+			"/images/premium-cat-bag05_ifiqak.webp",
+			"/images/premium-cat-bag05_ifiqak.webp",
+			"/images/premium-cat-bag07_m3sgsv.webp",
 		],
 		rating: 4.6,
 		stock: 20,
@@ -268,12 +268,12 @@ export const products = [
 		// offerPrice: 3499,
 		category: "bags",
 		image:
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776624401/labubu-bag01_txmfyi.jpg", // ← main thumbnail
+			"/images/labubu-bag01_txmfyi.webp", // ← main thumbnail
 		images: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776624401/labubu-bag01_txmfyi.jpg",
+			"/images/labubu-bag01_txmfyi.webp",
 		],
 		hdImages: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776624401/labubu-bag01_txmfyi.jpg",
+			"/images/labubu-bag01_txmfyi.webp",
 		],
 		rating: 4.0,
 		stock: 20,
@@ -288,10 +288,10 @@ export const products = [
 				// offerPrice: 3499,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776624401/labubu-bag01_txmfyi.jpg",
+					"/images/labubu-bag01_txmfyi.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776624401/labubu-bag01_txmfyi.jpg",
+					"/images/labubu-bag01_txmfyi.webp",
 				],
 			},
 			{
@@ -302,10 +302,10 @@ export const products = [
 				// offerPrice: 3699,
 				stock: 8,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776524055/labubu-bag02_y2qrlv.jpg",
+					"/images/labubu-bag02_y2qrlv.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776524055/labubu-bag02_y2qrlv.jpg",
+					"/images/labubu-bag02_y2qrlv.webp",
 				],
 			},
 			{
@@ -316,10 +316,10 @@ export const products = [
 				// offerPrice: 3499,
 				stock: 0, // ← 0 হলে swatch এ cross দেখাবে
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776524055/labubu-bag03_a5pyxm.jpg",
+					"/images/labubu-bag03_a5pyxm.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776524055/labubu-bag03_a5pyxm.jpg",
+					"/images/labubu-bag03_a5pyxm.webp",
 				],
 			},
 			{
@@ -330,10 +330,10 @@ export const products = [
 				// offerPrice: 3499,
 				stock: 20, // ← 0 হলে swatch এ cross দেখাবে
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776524055/labubu-bag04_lafzfj.jpg",
+					"/images/labubu-bag04_lafzfj.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776524055/labubu-bag04_lafzfj.jpg",
+					"/images/labubu-bag04_lafzfj.webp",
 				],
 			},
 			{
@@ -344,10 +344,10 @@ export const products = [
 				// offerPrice: 3499,
 				stock: 20, // ← 0 হলে swatch এ cross দেখাবে
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776524055/labubu-bag05_x3iqta.jpg",
+					"/images/labubu-bag05_x3iqta.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776524055/labubu-bag05_x3iqta.jpg",
+					"/images/labubu-bag05_x3iqta.webp",
 				],
 			},
 		],
@@ -376,12 +376,12 @@ export const products = [
 		// offerPrice: 3499,
 		category: "bags",
 		image:
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525708/cat-handbag_i1jm9r.jpg", // ← main thumbnail
+			"/images/cat-handbag_i1jm9r.webp", // ← main thumbnail
 		images: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525708/cat-handbag01_yki5vl.jpg",
+			"/images/cat-handbag01_yki5vl.webp",
 		],
 		hdImages: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525708/cat-handbag01_yki5vl.jpg",
+			"/images/cat-handbag01_yki5vl.webp",
 		],
 		rating: 4.0,
 		stock: 20,
@@ -396,12 +396,12 @@ export const products = [
 				// offerPrice: 3499,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525708/cat-handbag02_vkcibx.jpg",
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525708/cat-handbag03_ndwe9z.jpg",
+					"/images/cat-handbag02_vkcibx.webp",
+					"/images/cat-handbag03_ndwe9z.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525708/cat-handbag02_vkcibx.jpg",
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525708/cat-handbag03_ndwe9z.jpg",
+					"/images/cat-handbag02_vkcibx.webp",
+					"/images/cat-handbag03_ndwe9z.webp",
 				],
 			},
 			{
@@ -412,10 +412,10 @@ export const products = [
 				// offerPrice: 3699,
 				stock: 8,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525708/cat-handbag01_yki5vl.jpg",
+					"/images/cat-handbag01_yki5vl.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525708/cat-handbag01_yki5vl.jpg",
+					"/images/cat-handbag01_yki5vl.webp",
 				],
 			},
 
@@ -427,12 +427,12 @@ export const products = [
 				// offerPrice: 3499,
 				stock: 20, // ← 0 হলে swatch এ cross দেখাবে
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525712/cat-handbag04_mob3di.jpg",
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525710/cat-handbag05_utmlnb.jpg",
+					"/images/cat-handbag04_mob3di.webp",
+					"/images/cat-handbag05_utmlnb.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525712/cat-handbag04_mob3di.jpg",
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525710/cat-handbag05_utmlnb.jpg",
+					"/images/cat-handbag04_mob3di.webp",
+					"/images/cat-handbag05_utmlnb.webp",
 				],
 			},
 		],
@@ -465,16 +465,16 @@ export const products = [
 		offerPrice: 3499,
 		category: "toys",
 		image:
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776527482/Premium-Cat-Plush-Toy_m57aub.jpg", // ← main thumbnail
+			"/images/Premium-Cat-Plush-Toy_m57aub.webp", // ← main thumbnail
 		images: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776527478/Premium-Cat-Plush-Toy01_pq0dcj.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776527478/Premium-Cat-Plush-Toy02_v5hjr8.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776527478/Premium-Cat-Plush-Toy03_qtj1zd.jpg",
+			"/images/Premium-Cat-Plush-Toy01_pq0dcj.webp",
+			"/images/Premium-Cat-Plush-Toy02_v5hjr8.webp",
+			"/images/Premium-Cat-Plush-Toy03_qtj1zd.webp",
 		],
 		hdImages: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776527478/Premium-Cat-Plush-Toy01_pq0dcj.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776527478/Premium-Cat-Plush-Toy02_v5hjr8.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776527478/Premium-Cat-Plush-Toy03_qtj1zd.jpg",
+			"/images/Premium-Cat-Plush-Toy01_pq0dcj.webp",
+			"/images/Premium-Cat-Plush-Toy02_v5hjr8.webp",
+			"/images/Premium-Cat-Plush-Toy03_qtj1zd.webp",
 		],
 		rating: 4.0,
 		stock: 20,
@@ -488,8 +488,8 @@ export const products = [
 		// 		price: 1250,
 		// 		offerPrice: 3499,
 		// 		stock: 15,
-		// 		images: ["https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525708/cat-handbag02_vkcibx.jpg", "https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525708/cat-handbag03_ndwe9z.jpg"],
-		// 		hdImages: ["https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525708/cat-handbag02_vkcibx.jpg", "https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525708/cat-handbag03_ndwe9z.jpg"],
+		// 		images: ["/images/cat-handbag02_vkcibx.webp", "/images/cat-handbag03_ndwe9z.webp"],
+		// 		hdImages: ["/images/cat-handbag02_vkcibx.webp", "/images/cat-handbag03_ndwe9z.webp"],
 		// 	},
 		// 	{
 		// 		name: "Cat Hand Bag Grey", // ← এই name দেখাবে
@@ -498,8 +498,8 @@ export const products = [
 		// 		price: 1250,
 		// 		offerPrice: 3699,
 		// 		stock: 8,
-		// 		images: [ "https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525708/cat-handbag01_yki5vl.jpg"],
-		// 		hdImages: [ "https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525708/cat-handbag01_yki5vl.jpg"],
+		// 		images: [ "/images/cat-handbag01_yki5vl.webp"],
+		// 		hdImages: [ "/images/cat-handbag01_yki5vl.webp"],
 		// 	},
 		// 	{
 		// 		name: "Labubu Doll Backpack Green ",
@@ -508,8 +508,8 @@ export const products = [
 		// 		price: 1250,
 		// 		offerPrice: 3499,
 		// 		stock: 0, // ← 0 হলে swatch এ cross দেখাবে
-		// 		images: ["https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776524055/labubu-bag03_a5pyxm.jpg"],
-		// 		hdImages: ["https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776524055/labubu-bag03_a5pyxm.jpg"],
+		// 		images: ["/images/labubu-bag03_a5pyxm.webp"],
+		// 		hdImages: ["/images/labubu-bag03_a5pyxm.webp"],
 		// 	},
 		// 	{
 		// 		name: "Cat Hand Bag Yellow ",
@@ -518,8 +518,8 @@ export const products = [
 		// 		price: 1250,
 		// 		offerPrice: 3499,
 		// 		stock: 20, // ← 0 হলে swatch এ cross দেখাবে
-		// 		images: ["https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525712/cat-handbag04_mob3di.jpg" , "https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525710/cat-handbag05_utmlnb.jpg"],
-		// 		hdImages: [https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525712/cat-handbag04_mob3di.jpg" , "https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776525710/cat-handbag05_utmlnb.jpg"],
+		// 		images: ["/images/cat-handbag04_mob3di.webp" , "/images/cat-handbag05_utmlnb.webp"],
+		// 		hdImages: [/images/cat-handbag04_mob3di.webp" , "/images/cat-handbag05_utmlnb.webp"],
 		// 	},
 		// 	{
 		// 		name: "Labubu Doll Backpack Coffee ",
@@ -528,8 +528,8 @@ export const products = [
 		// 		price: 1250,
 		// 		offerPrice: 3499,
 		// 		stock: 20, // ← 0 হলে swatch এ cross দেখাবে
-		// 		images: ["https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776524055/labubu-bag05_x3iqta.jpg"],
-		// 		hdImages: ["https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776524055/labubu-bag05_x3iqta.jpg"],
+		// 		images: ["/images/labubu-bag05_x3iqta.webp"],
+		// 		hdImages: ["/images/labubu-bag05_x3iqta.webp"],
 		// 	},
 		// ],
 
@@ -562,12 +562,12 @@ export const products = [
 		// offerPrice: 1250,
 		category: "drinkWare",
 		image:
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776529991/BunnyBottle_gido9t.jpg", // ← main thumbnail
+			"/images/BunnyBottle_gido9t.webp", // ← main thumbnail
 		images: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776529990/BunnyBottle01_pd9bar.jpg",
+			"/images/BunnyBottle01_pd9bar.webp",
 		],
 		hdImages: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776529990/BunnyBottle01_pd9bar.jpg",
+			"/images/BunnyBottle01_pd9bar.webp",
 		],
 		rating: 4.0,
 		stock: 20,
@@ -582,10 +582,10 @@ export const products = [
 				// offerPrice: 3499,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776529990/BunnyBottle01_pd9bar.jpg",
+					"/images/BunnyBottle01_pd9bar.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776529990/BunnyBottle01_pd9bar.jpg",
+					"/images/BunnyBottle01_pd9bar.webp",
 				],
 			},
 			{
@@ -596,10 +596,10 @@ export const products = [
 				// offerPrice: 3699,
 				stock: 8,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776529991/BunnyBottle02_wd9whp.jpg",
+					"/images/BunnyBottle02_wd9whp.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776529991/BunnyBottle02_wd9whp.jpg",
+					"/images/BunnyBottle02_wd9whp.webp",
 				],
 			},
 			{
@@ -610,10 +610,10 @@ export const products = [
 				// offerPrice: 3499,
 				stock: 0, // ← 0 হলে swatch এ cross দেখাবে
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776529992/BunnyBottle04_jjedpz.jpg",
+					"/images/BunnyBottle04_jjedpz.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776529992/BunnyBottle04_jjedpz.jpg",
+					"/images/BunnyBottle04_jjedpz.webp",
 				],
 			},
 			{
@@ -624,10 +624,10 @@ export const products = [
 				// offerPrice: 3499,
 				stock: 20, // ← 0 হলে swatch এ cross দেখাবে
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776529991/BunnyBottle03_kl1msd.jpg",
+					"/images/BunnyBottle03_kl1msd.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776529991/BunnyBottle03_kl1msd.jpg",
+					"/images/BunnyBottle03_kl1msd.webp",
 				],
 			},
 		],
@@ -663,12 +663,12 @@ export const products = [
 		offerPrice: 1500,
 		category: "digitalPrayerTasbih",
 		image:
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776623885/Tashbih_qjvbrr.jpg", // ← main thumbnail
+			"/images/Tashbih_qjvbrr.webp", // ← main thumbnail
 		images: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_2_vhsrlt.jpg",
+			"/images/Tashbih_2_vhsrlt.webp",
 		],
 		hdImages: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_2_vhsrlt.jpg",
+			"/images/Tashbih_2_vhsrlt.webp",
 		],
 		rating: 4.0,
 		stock: 20,
@@ -683,10 +683,10 @@ export const products = [
 				offerPrice: 1500,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_2_vhsrlt.jpg",
+					"/images/Tashbih_2_vhsrlt.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_2_vhsrlt.jpg",
+					"/images/Tashbih_2_vhsrlt.webp",
 				],
 			},
 			{
@@ -697,10 +697,10 @@ export const products = [
 				offerPrice: 1500,
 				stock: 8,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_4_dxuxxm.jpg",
+					"/images/Tashbih_4_dxuxxm.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_4_dxuxxm.jpg",
+					"/images/Tashbih_4_dxuxxm.webp",
 				],
 			},
 			{
@@ -711,10 +711,10 @@ export const products = [
 				offerPrice: 1500,
 				stock: 20, // ← 0 হলে swatch এ cross দেখাবে
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_5_oivhi8.jpg",
+					"/images/Tashbih_5_oivhi8.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_5_oivhi8.jpg",
+					"/images/Tashbih_5_oivhi8.webp",
 				],
 			},
 			{
@@ -725,10 +725,10 @@ export const products = [
 				offerPrice: 1500,
 				stock: 20, // ← 0 হলে swatch এ cross দেখাবে
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534317/Tashbih_3_lqves0.jpg",
+					"/images/Tashbih_3_lqves0.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534317/Tashbih_3_lqves0.jpg",
+					"/images/Tashbih_3_lqves0.webp",
 				],
 			},
 			{
@@ -739,10 +739,10 @@ export const products = [
 				offerPrice: 1500,
 				stock: 20, // ← 0 হলে swatch এ cross দেখাবে
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_1_xk5xu9.jpg",
+					"/images/Tashbih_1_xk5xu9.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_1_xk5xu9.jpg",
+					"/images/Tashbih_1_xk5xu9.webp",
 				],
 			},
 		],
@@ -774,26 +774,26 @@ export const products = [
 		// offerPrice: 1500,
 		category: "drinkWare",
 		image:
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794549/LuxuryFloralTumbler_6_tannch.jpg", // ← main thumbnail
+			"/images/LuxuryFloralTumbler_6_tannch.webp", // ← main thumbnail
 		images: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794549/LuxuryFloralTumbler_6_tannch.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794549/LuxuryFloralTumbler_4_erjezt.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794550/LuxuryFloralTumbler_5_yyvl1y.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794549/LuxuryFloralTumbler_7_maghjk.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794549/LuxuryFloralTumbler_1_c1jtdj.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794550/LuxuryFloralTumbler_3_d44bfj.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794549/LuxuryFloralTumbler_2_nrya56.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794549/LuxuryFloralTumbler_4_erjezt.jpg",
+			"/images/LuxuryFloralTumbler_6_tannch.webp",
+			"/images/LuxuryFloralTumbler_4_erjezt.webp",
+			"/images/LuxuryFloralTumbler_5_yyvl1y.webp",
+			"/images/LuxuryFloralTumbler_7_maghjk.webp",
+			"/images/LuxuryFloralTumbler_1_c1jtdj.webp",
+			"/images/LuxuryFloralTumbler_3_d44bfj.webp",
+			"/images/LuxuryFloralTumbler_2_nrya56.webp",
+			"/images/LuxuryFloralTumbler_4_erjezt.webp",
 		],
 		hdImages: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794549/LuxuryFloralTumbler_6_tannch.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794549/LuxuryFloralTumbler_4_erjezt.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794550/LuxuryFloralTumbler_5_yyvl1y.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794549/LuxuryFloralTumbler_7_maghjk.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794549/LuxuryFloralTumbler_1_c1jtdj.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794550/LuxuryFloralTumbler_3_d44bfj.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794549/LuxuryFloralTumbler_2_nrya56.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776794549/LuxuryFloralTumbler_4_erjezt.jpg",
+			"/images/LuxuryFloralTumbler_6_tannch.webp",
+			"/images/LuxuryFloralTumbler_4_erjezt.webp",
+			"/images/LuxuryFloralTumbler_5_yyvl1y.webp",
+			"/images/LuxuryFloralTumbler_7_maghjk.webp",
+			"/images/LuxuryFloralTumbler_1_c1jtdj.webp",
+			"/images/LuxuryFloralTumbler_3_d44bfj.webp",
+			"/images/LuxuryFloralTumbler_2_nrya56.webp",
+			"/images/LuxuryFloralTumbler_4_erjezt.webp",
 		],
 		rating: 4.0,
 		stock: 20,
@@ -808,10 +808,10 @@ export const products = [
 		// 		offerPrice: 1500,
 		// 		stock: 15,
 		// 		images: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_2_vhsrlt.jpg",
+		// 			"/images/Tashbih_2_vhsrlt.webp",
 		// 		],
 		// 		hdImages: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_2_vhsrlt.jpg",
+		// 			"/images/Tashbih_2_vhsrlt.webp",
 		// 		],
 		// 	},
 		// 	{
@@ -822,10 +822,10 @@ export const products = [
 		// 		offerPrice: 1500,
 		// 		stock: 8,
 		// 		images: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_4_dxuxxm.jpg",
+		// 			"/images/Tashbih_4_dxuxxm.webp",
 		// 		],
 		// 		hdImages: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_4_dxuxxm.jpg",
+		// 			"/images/Tashbih_4_dxuxxm.webp",
 		// 		],
 		// 	},
 		// 	{
@@ -836,10 +836,10 @@ export const products = [
 		// 		offerPrice: 1500,
 		// 		stock: 20, // ← 0 হলে swatch এ cross দেখাবে
 		// 		images: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_5_oivhi8.jpg",
+		// 			"/images/Tashbih_5_oivhi8.webp",
 		// 		],
 		// 		hdImages: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_5_oivhi8.jpg",
+		// 			"/images/Tashbih_5_oivhi8.webp",
 		// 		],
 		// 	},
 		// 	{
@@ -850,10 +850,10 @@ export const products = [
 		// 		offerPrice: 1500,
 		// 		stock: 20, // ← 0 হলে swatch এ cross দেখাবে
 		// 		images: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534317/Tashbih_3_lqves0.jpg",
+		// 			"/images/Tashbih_3_lqves0.webp",
 		// 		],
 		// 		hdImages: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534317/Tashbih_3_lqves0.jpg",
+		// 			"/images/Tashbih_3_lqves0.webp",
 		// 		],
 		// 	},
 		// 	{
@@ -864,10 +864,10 @@ export const products = [
 		// 		offerPrice: 1500,
 		// 		stock: 20, // ← 0 হলে swatch এ cross দেখাবে
 		// 		images: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_1_xk5xu9.jpg",
+		// 			"/images/Tashbih_1_xk5xu9.webp",
 		// 		],
 		// 		hdImages: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_1_xk5xu9.jpg",
+		// 			"/images/Tashbih_1_xk5xu9.webp",
 		// 		],
 		// 	},
 		// ],
@@ -899,20 +899,20 @@ export const products = [
 		// offerPrice: 1500,
 		category: "catBag",
 		image:
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776797862/MiniFluffyCatBag_3_hg8k6o.jpg", // ← main thumbnail
+			"/images/MiniFluffyCatBag_3_hg8k6o.webp", // ← main thumbnail
 		images: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776797862/MiniFluffyCatBag_3_hg8k6o.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776797861/MiniFluffyCatBag_5_ldmesj.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776797862/MiniFluffyCatBag_4_lkelxn.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776797862/MiniFluffyCatBag_1_a3odza.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776797862/MiniFluffyCatBag_2_lhmem5.jpg",
+			"/images/MiniFluffyCatBag_3_hg8k6o.webp",
+			"/images/MiniFluffyCatBag_5_ldmesj.webp",
+			"/images/MiniFluffyCatBag_4_lkelxn.webp",
+			"/images/MiniFluffyCatBag_1_a3odza.webp",
+			"/images/MiniFluffyCatBag_2_lhmem5.webp",
 		],
 		hdImages: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776797862/MiniFluffyCatBag_3_hg8k6o.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776797861/MiniFluffyCatBag_5_ldmesj.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776797862/MiniFluffyCatBag_4_lkelxn.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776797862/MiniFluffyCatBag_1_a3odza.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776797862/MiniFluffyCatBag_2_lhmem5.jpg",
+			"/images/MiniFluffyCatBag_3_hg8k6o.webp",
+			"/images/MiniFluffyCatBag_5_ldmesj.webp",
+			"/images/MiniFluffyCatBag_4_lkelxn.webp",
+			"/images/MiniFluffyCatBag_1_a3odza.webp",
+			"/images/MiniFluffyCatBag_2_lhmem5.webp",
 		],
 		rating: 4.0,
 		stock: 20,
@@ -927,10 +927,10 @@ export const products = [
 		// 		offerPrice: 1500,
 		// 		stock: 15,
 		// 		images: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_2_vhsrlt.jpg",
+		// 			"/images/Tashbih_2_vhsrlt.webp",
 		// 		],
 		// 		hdImages: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_2_vhsrlt.jpg",
+		// 			"/images/Tashbih_2_vhsrlt.webp",
 		// 		],
 		// 	},
 		// 	{
@@ -941,10 +941,10 @@ export const products = [
 		// 		offerPrice: 1500,
 		// 		stock: 8,
 		// 		images: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_4_dxuxxm.jpg",
+		// 			"/images/Tashbih_4_dxuxxm.webp",
 		// 		],
 		// 		hdImages: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_4_dxuxxm.jpg",
+		// 			"/images/Tashbih_4_dxuxxm.webp",
 		// 		],
 		// 	},
 		// 	{
@@ -955,10 +955,10 @@ export const products = [
 		// 		offerPrice: 1500,
 		// 		stock: 20, // ← 0 হলে swatch এ cross দেখাবে
 		// 		images: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_5_oivhi8.jpg",
+		// 			"/images/Tashbih_5_oivhi8.webp",
 		// 		],
 		// 		hdImages: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_5_oivhi8.jpg",
+		// 			"/images/Tashbih_5_oivhi8.webp",
 		// 		],
 		// 	},
 		// 	{
@@ -969,10 +969,10 @@ export const products = [
 		// 		offerPrice: 1500,
 		// 		stock: 20, // ← 0 হলে swatch এ cross দেখাবে
 		// 		images: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534317/Tashbih_3_lqves0.jpg",
+		// 			"/images/Tashbih_3_lqves0.webp",
 		// 		],
 		// 		hdImages: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534317/Tashbih_3_lqves0.jpg",
+		// 			"/images/Tashbih_3_lqves0.webp",
 		// 		],
 		// 	},
 		// 	{
@@ -983,10 +983,10 @@ export const products = [
 		// 		offerPrice: 1500,
 		// 		stock: 20, // ← 0 হলে swatch এ cross দেখাবে
 		// 		images: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_1_xk5xu9.jpg",
+		// 			"/images/Tashbih_1_xk5xu9.webp",
 		// 		],
 		// 		hdImages: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_1_xk5xu9.jpg",
+		// 			"/images/Tashbih_1_xk5xu9.webp",
 		// 		],
 		// 	},
 		// ],
@@ -1019,12 +1019,12 @@ export const products = [
 		// offerPrice: 1500,
 		category: "toys",
 		image:
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_1_xb8khd.jpg", // ← main thumbnail
+			"/images/cat-key-chain_1_xb8khd.webp", // ← main thumbnail
 		images: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_1_xb8khd.jpg",
+			"/images/cat-key-chain_1_xb8khd.webp",
 		],
 		hdImages: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_1_xb8khd.jpg",
+			"/images/cat-key-chain_1_xb8khd.webp",
 		],
 		rating: 4.0,
 		stock: 20,
@@ -1039,10 +1039,10 @@ export const products = [
 				// offerPrice: 1500,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_1_xb8khd.jpg",
+					"/images/cat-key-chain_1_xb8khd.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_1_xb8khd.jpg",
+					"/images/cat-key-chain_1_xb8khd.webp",
 				],
 			},
 			{
@@ -1053,10 +1053,10 @@ export const products = [
 				// offerPrice: 1500,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_1_xb8khd.jpg",
+					"/images/cat-key-chain_1_xb8khd.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_1_xb8khd.jpg",
+					"/images/cat-key-chain_1_xb8khd.webp",
 				],
 			},
 			{
@@ -1067,10 +1067,10 @@ export const products = [
 				// offerPrice: 1500,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_1_xb8khd.jpg",
+					"/images/cat-key-chain_1_xb8khd.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_1_xb8khd.jpg",
+					"/images/cat-key-chain_1_xb8khd.webp",
 				],
 			},
 			{
@@ -1081,10 +1081,10 @@ export const products = [
 				// offerPrice: 1500,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_1_xb8khd.jpg",
+					"/images/cat-key-chain_1_xb8khd.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_1_xb8khd.jpg",
+					"/images/cat-key-chain_1_xb8khd.webp",
 				],
 			},
 			{
@@ -1095,10 +1095,10 @@ export const products = [
 				// offerPrice: 1500,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_1_xb8khd.jpg",
+					"/images/cat-key-chain_1_xb8khd.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_1_xb8khd.jpg",
+					"/images/cat-key-chain_1_xb8khd.webp",
 				],
 			},
 		],
@@ -1131,12 +1131,12 @@ export const products = [
 		// offerPrice: 1500,
 		category: "toys",
 		image:
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_2_oiagbh.jpg", // ← main thumbnail
+			"/images/cat-key-chain_2_oiagbh.webp", // ← main thumbnail
 		images: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_2_oiagbh.jpg",
+			"/images/cat-key-chain_2_oiagbh.webp",
 		],
 		hdImages: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_2_oiagbh.jpg",
+			"/images/cat-key-chain_2_oiagbh.webp",
 		],
 		rating: 4.0,
 		stock: 20,
@@ -1151,10 +1151,10 @@ export const products = [
 				// offerPrice: 1500,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_2_oiagbh.jpg",
+					"/images/cat-key-chain_2_oiagbh.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_2_oiagbh.jpg",
+					"/images/cat-key-chain_2_oiagbh.webp",
 				],
 			},
 			{
@@ -1165,10 +1165,10 @@ export const products = [
 				// offerPrice: 1500,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_2_oiagbh.jpg",
+					"/images/cat-key-chain_2_oiagbh.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_2_oiagbh.jpg",
+					"/images/cat-key-chain_2_oiagbh.webp",
 				],
 			},
 			{
@@ -1179,10 +1179,10 @@ export const products = [
 				// offerPrice: 1500,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_2_oiagbh.jpg",
+					"/images/cat-key-chain_2_oiagbh.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_2_oiagbh.jpg",
+					"/images/cat-key-chain_2_oiagbh.webp",
 				],
 			},
 			{
@@ -1193,10 +1193,10 @@ export const products = [
 				// offerPrice: 1500,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_2_oiagbh.jpg",
+					"/images/cat-key-chain_2_oiagbh.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_2_oiagbh.jpg",
+					"/images/cat-key-chain_2_oiagbh.webp",
 				],
 			},
 		],
@@ -1229,14 +1229,14 @@ export const products = [
 		// offerPrice: 1500,
 		category: "toys",
 		image:
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg", // ← main thumbnail
+			"/images/cat-key-chain_3_th0ewp.webp", // ← main thumbnail
 		images: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+			"/images/cat-key-chain_3_th0ewp.webp",
+			"/images/cat-key-chain_ztahiu.webp",
 		],
 		hdImages: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+			"/images/cat-key-chain_3_th0ewp.webp",
+			"/images/cat-key-chain_ztahiu.webp",
 		],
 		rating: 4.0,
 		stock: 20,
@@ -1251,12 +1251,12 @@ export const products = [
 				// offerPrice: 1500,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+					"/images/cat-key-chain_3_th0ewp.webp",
+					"/images/cat-key-chain_ztahiu.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+					"/images/cat-key-chain_3_th0ewp.webp",
+					"/images/cat-key-chain_ztahiu.webp",
 				],
 			},
 			{
@@ -1267,12 +1267,12 @@ export const products = [
 				// offerPrice: 1500,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+					"/images/cat-key-chain_3_th0ewp.webp",
+					"/images/cat-key-chain_ztahiu.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+					"/images/cat-key-chain_3_th0ewp.webp",
+					"/images/cat-key-chain_ztahiu.webp",
 				],
 			},
 			{
@@ -1283,12 +1283,12 @@ export const products = [
 				// offerPrice: 1500,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+					"/images/cat-key-chain_3_th0ewp.webp",
+					"/images/cat-key-chain_ztahiu.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+					"/images/cat-key-chain_3_th0ewp.webp",
+					"/images/cat-key-chain_ztahiu.webp",
 				],
 			},
 			{
@@ -1299,12 +1299,12 @@ export const products = [
 				// offerPrice: 1500,
 				stock: 15,
 				images: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+					"/images/cat-key-chain_3_th0ewp.webp",
+					"/images/cat-key-chain_ztahiu.webp",
 				],
 				hdImages: [
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-					"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+					"/images/cat-key-chain_3_th0ewp.webp",
+					"/images/cat-key-chain_ztahiu.webp",
 				],
 			},
 		],
@@ -1336,12 +1336,12 @@ export const products = [
 		// offerPrice: 1500,
 		category: "toys",
 		image:
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776799902/FanHats_le8sbi.jpg", // ← main thumbnail
+			"/images/FanHats_le8sbi.webp", // ← main thumbnail
 		images: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776799902/FanHats_le8sbi.jpg",
+			"/images/FanHats_le8sbi.webp",
 		],
 		hdImages: [
-			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776799902/FanHats_le8sbi.jpg",
+			"/images/FanHats_le8sbi.webp",
 		],
 		rating: 4.0,
 		stock: 20,
@@ -1356,12 +1356,12 @@ export const products = [
 		// 		// offerPrice: 1500,
 		// 		stock: 15,
 		// 		images: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+		// 			"/images/cat-key-chain_3_th0ewp.webp",
+		// 			"/images/cat-key-chain_ztahiu.webp",
 		// 		],
 		// 		hdImages: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+		// 			"/images/cat-key-chain_3_th0ewp.webp",
+		// 			"/images/cat-key-chain_ztahiu.webp",
 		// 		],
 		// 	},
 		// 	{
@@ -1372,12 +1372,12 @@ export const products = [
 		// 		// offerPrice: 1500,
 		// 		stock: 15,
 		// 		images: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+		// 			"/images/cat-key-chain_3_th0ewp.webp",
+		// 			"/images/cat-key-chain_ztahiu.webp",
 		// 		],
 		// 		hdImages: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+		// 			"/images/cat-key-chain_3_th0ewp.webp",
+		// 			"/images/cat-key-chain_ztahiu.webp",
 		// 		],
 		// 	},
 		// 	{
@@ -1388,12 +1388,12 @@ export const products = [
 		// 		// offerPrice: 1500,
 		// 		stock: 15,
 		// 		images: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+		// 			"/images/cat-key-chain_3_th0ewp.webp",
+		// 			"/images/cat-key-chain_ztahiu.webp",
 		// 		],
 		// 		hdImages: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+		// 			"/images/cat-key-chain_3_th0ewp.webp",
+		// 			"/images/cat-key-chain_ztahiu.webp",
 		// 		],
 		// 	},
 		// 	{
@@ -1404,12 +1404,12 @@ export const products = [
 		// 		// offerPrice: 1500,
 		// 		stock: 15,
 		// 		images: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+		// 			"/images/cat-key-chain_3_th0ewp.webp",
+		// 			"/images/cat-key-chain_ztahiu.webp",
 		// 		],
 		// 		hdImages: [
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_3_th0ewp.jpg",
-		// 			"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776798624/cat-key-chain_ztahiu.jpg",
+		// 			"/images/cat-key-chain_3_th0ewp.webp",
+		// 			"/images/cat-key-chain_ztahiu.webp",
 		// 		],
 		// 	},
 		// ],
@@ -1516,12 +1516,12 @@ export const getDiscountPercentage = (originalPrice, offerPrice) => {
 // 	offerPrice: 1500,
 // 	category: "digitalPrayerTasbih",
 // 	image:
-// 		"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_xqluhy.jpg", // ← main thumbnail
+// 		"/images/Tashbih_qjvbrr.webp", // ← main thumbnail
 // 	images: [
-// 		"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_2_vhsrlt.jpg",
+// 		"/images/Tashbih_2_vhsrlt.webp",
 // 	],
 // 	hdImages: [
-// 		"https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_2_vhsrlt.jpg",
+// 		"/images/Tashbih_2_vhsrlt.webp",
 // 	],
 // 	rating: 4.0,
 // 	stock: 20,
@@ -1535,8 +1535,8 @@ export const getDiscountPercentage = (originalPrice, offerPrice) => {
 // 	// 		price: 1999,
 // 	// 		offerPrice: 1500,
 // 	// 		stock: 15,
-// 	// 		images: ["https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_2_vhsrlt.jpg"],
-// 	// 		hdImages: ["https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_2_vhsrlt.jpg"],
+// 	// 		images: ["/images/Tashbih_2_vhsrlt.webp"],
+// 	// 		hdImages: ["/images/Tashbih_2_vhsrlt.webp"],
 // 	// 	},
 // 	// 	{
 // 	// 		name: "Tashbih Black & White", // ← এই name দেখাবে
@@ -1545,8 +1545,8 @@ export const getDiscountPercentage = (originalPrice, offerPrice) => {
 // 	// 		price: 1999,
 // 	// 		offerPrice: 1500,
 // 	// 		stock: 8,
-// 	// 		images: [ "https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_4_dxuxxm.jpg"],
-// 	// 		hdImages: [ "https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_4_dxuxxm.jpg"],
+// 	// 		images: [ "/images/Tashbih_4_dxuxxm.webp"],
+// 	// 		hdImages: [ "/images/Tashbih_4_dxuxxm.webp"],
 // 	// 	},
 // 	// 	{
 // 	// 		name: "Tashbih Red & Grey",
@@ -1555,8 +1555,8 @@ export const getDiscountPercentage = (originalPrice, offerPrice) => {
 // 	// 		price: 1999,
 // 	// 		offerPrice: 1500,
 // 	// 		stock: 0, // ← 0 হলে swatch এ cross দেখাবে
-// 	// 		images: ["https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_5_oivhi8.jpg"],
-// 	// 		hdImages: ["https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534315/Tashbih_5_oivhi8.jpg"],
+// 	// 		images: ["/images/Tashbih_5_oivhi8.webp"],
+// 	// 		hdImages: ["/images/Tashbih_5_oivhi8.webp"],
 // 	// 	},
 // 	// 	{
 // 	// 		name: "Tashbih Yellow & Orange",
@@ -1565,8 +1565,8 @@ export const getDiscountPercentage = (originalPrice, offerPrice) => {
 // 	// 		price: 1999,
 // 	// 		offerPrice: 1500,
 // 	// 		stock: 20, // ← 0 হলে swatch এ cross দেখাবে
-// 	// 		images: ["https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534317/Tashbih_3_lqves0.jpg"],
-// 	// 		hdImages: ["https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534317/Tashbih_3_lqves0.jpg"],
+// 	// 		images: ["/images/Tashbih_3_lqves0.webp"],
+// 	// 		hdImages: ["/images/Tashbih_3_lqves0.webp"],
 // 	// 	},
 // 	// 	{
 // 	// 		name: "Tashbih Blue ",
@@ -1575,8 +1575,8 @@ export const getDiscountPercentage = (originalPrice, offerPrice) => {
 // 	// 		price: 1999,
 // 	// 		offerPrice: 1500,
 // 	// 		stock: 20, // ← 0 হলে swatch এ cross দেখাবে
-// 	// 		images: ["https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_1_xk5xu9.jpg"],
-// 	// 		hdImages: ["https://res.cloudinary.com/dltlnoi9z/image/upload/q_auto/f_auto/v1776534316/Tashbih_1_xk5xu9.jpg"],
+// 	// 		images: ["/images/Tashbih_1_xk5xu9.webp"],
+// 	// 		hdImages: ["/images/Tashbih_1_xk5xu9.webp"],
 // 	// 	},
 // 	// ],
 

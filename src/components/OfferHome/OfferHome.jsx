@@ -9,7 +9,6 @@ import { Link } from "react-router-dom";
 import Container from "../../components/layout/Container";
 import { useCart } from "../../context/CartContext";
 import { getDiscountPercentage, products } from "../../data/products";
-import { clImg, clSrcSet } from "../../utils/cloudinaryImage";
 
 const getSlidesPerView = () => {
 	if (typeof window === "undefined") return 3;
@@ -147,9 +146,7 @@ const OfferHome = () => {
 											<div className="relative overflow-hidden rounded-t-xl aspect-square sm:aspect-[4/5]">
 												<Link to={`/products/${product.id}`} tabIndex={-1} aria-hidden="true">
 													<img
-														src={clImg(product.image, { width: 400, quality: "auto" })}
-														srcSet={clSrcSet(product.image, [250, 400, 600], "auto")}
-														sizes="(max-width: 640px) 45vw, (max-width: 1024px) 45vw, 30vw"
+														src={product.image}
 														alt={product.name}
 														loading={i === 0 ? "eager" : "lazy"}
 														fetchPriority={i === 0 ? "high" : "auto"}

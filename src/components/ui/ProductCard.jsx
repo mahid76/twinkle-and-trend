@@ -12,14 +12,13 @@
  *
  * Both variants use <OptimizedImage> which handles:
  *   - Correct loading / fetchPriority per position (priority prop)
- *   - Cloudinary srcSet + sizes
  *   - width/height attributes → no CLS
  */
 
 import { memo } from "react";
 import { Link } from "react-router-dom";
 import { getDiscountPercentage } from "../../data/products";
-import OptimizedImage, { SIZES, WIDTHS } from "./OptimizedImage";
+import OptimizedImage from "./OptimizedImage";
 
 // Cart icon (shared SVG)
 const CartIcon = ({ className = "w-4 h-4" }) => (
@@ -100,11 +99,6 @@ const ProductCard = memo(
 		const displayPrice = hasOffer ? product.offerPrice : product.price;
 		const originalPrice = hasOffer ? product.price : null;
 
-		// ── Image config: compact cards are narrower → different sizes hint ──
-		const imgSizes = compact ? SIZES.productWide : SIZES.productGrid;
-		const imgWidths = compact ? [300, 500, 700] : WIDTHS.product;
-		// eco quality for cards — imperceptible difference, ~40% smaller
-
 		return (
 			<Link
 				to={`/products/${product.id}`}
@@ -129,22 +123,10 @@ const ProductCard = memo(
 						alt={product.name}
 						priority={priority}
 						aspectRatio="4/5"
-						widths={imgWidths}
-						sizes={imgSizes}
 						quality="auto:eco"
 						wrapClass="w-full"
 						className="transition-transform duration-500 group-hover:scale-105 select-none"
 					/>
-
-					{/* Watermark */}
-					<div
-						className="absolute inset-0 flex items-center justify-center pointer-events-none"
-						aria-hidden="true"
-					>
-						<p className="text-[#D15F93] text-xl font-bold opacity-20 rotate-[-20deg] select-none">
-							Twinkle and Trend BD
-						</p>
-					</div>
 
 					{/* Wishlist button (optional) */}
 					{onWishlist && (

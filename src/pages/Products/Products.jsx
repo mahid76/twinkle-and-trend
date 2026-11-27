@@ -6,7 +6,6 @@ import { categories as navCategories } from "../../components/Navbar/Categories"
 import { useCart } from "../../context/CartContext";
 import { useWishlist } from "../../context/WishlistContext";
 import { getDiscountPercentage, products } from "../../data/products";
-import { clImg, clSrcSet } from "../../utils/cloudinaryImage";
 
 const SkeletonCard = () => (
 	<div className="bg-white rounded-md md:rounded-lg shadow-sm overflow-hidden animate-pulse">
@@ -256,16 +255,7 @@ const Products = () => {
 												onContextMenu={(e) => e.preventDefault()}
 											>
 												<img
-													src={clImg(product.image, {
-														width: 400,
-														quality: "auto:eco",
-													})}
-													srcSet={clSrcSet(
-														product.image,
-														[300, 500, 700],
-														"auto:eco",
-													)}
-													sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
+													src={product.image}
 													alt={product.name}
 													loading={idx < 4 ? "eager" : "lazy"}
 													fetchPriority={idx === 0 ? "high" : "auto"}
@@ -276,11 +266,6 @@ const Products = () => {
 													height="500"
 													className="w-full h-full object-cover select-none transition-transform duration-500 hover:scale-105"
 												/>
-												<div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-													<p className="text-[#D15F93] text-xl font-bold opacity-30 rotate-[-20deg]">
-														Twinkle and Trend BD
-													</p>
-												</div>
 											</div>
 
 											<button

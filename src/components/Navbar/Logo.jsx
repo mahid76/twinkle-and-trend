@@ -18,7 +18,7 @@ const Logo = ({ onClick }) => (
 	<Link to="/" onClick={onClick} aria-label="Twinkle and Trend BD — হোম পেজ">
 		<div className="flex items-center gap-2">
 			<img
-				src="https://res.cloudinary.com/dltlnoi9z/image/upload/f_webp,q_auto,w_80/v1776204520/logo_bs89oj.png"
+				src="/images/logo_bs89oj.webp"
 				alt="Twinkle and Trend BD logo"
 				width={80}
 				height={40}

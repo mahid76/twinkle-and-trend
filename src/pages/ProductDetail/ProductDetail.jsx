@@ -6,12 +6,6 @@ import { useCart } from "../../context/CartContext";
 import { useWishlist } from "../../context/WishlistContext";
 import { getDiscountPercentage, getProductById } from "../../data/products";
 
-// ─── Cloudinary WebP ──────────────────────────────────────────────────────────
-const cldWebp = (url, width) => {
-	if (!url || !url.includes("cloudinary.com")) return url;
-	return url.replace(/\/upload\/[^/]*\//, `/upload/f_webp,q_auto,w_${width}/`);
-};
-
 // ─── Skeleton (শুধু প্রথমবার lazy chunk load এ দেখাবে) ───────────────────────
 const ProductDetailSkeleton = () => (
 	<Container>
@@ -127,14 +121,6 @@ const ImageZoomModal = ({ image, onClose }) => {
 						backgroundPosition: `${pos.x}% ${pos.y}%`,
 					}}
 				/>
-				<div
-					className="absolute inset-0 flex items-center justify-center pointer-events-none"
-					aria-hidden="true"
-				>
-					<p className="text-white text-2xl font-bold opacity-15 rotate-[-20deg] whitespace-nowrap">
-						Twinkle and Trend BD
-					</p>
-				</div>
 			</div>
 		</div>
 	);
@@ -172,14 +158,6 @@ const ZoomPanel = ({
 					backgroundPosition: `${zoomPos.x}% ${zoomPos.y}%`,
 				}}
 			/>
-			<div
-				className="absolute inset-0 flex items-center justify-center pointer-events-none"
-				aria-hidden="true"
-			>
-				<p className="text-[#D15F93] text-lg font-bold opacity-25 rotate-[-20deg] whitespace-nowrap">
-					Twinkle and Trend BD
-				</p>
-			</div>
 		</div>
 	);
 };
@@ -501,9 +479,7 @@ Please confirm my order!
 								onContextMenu={(e) => e.preventDefault()}
 							>
 								<img
-									src={cldWebp(currentImage, 900)}
-									srcSet={`${cldWebp(currentImage, 500)} 500w, ${cldWebp(currentImage, 900)} 900w`}
-									sizes="(max-width: 768px) 280px, (max-width: 1024px) 380px, 450px"
+								src={currentImage}
 									alt={displayName}
 									loading="eager"
 									fetchPriority="high"
@@ -514,14 +490,6 @@ Please confirm my order!
 									width="450"
 									height="562"
 								/>
-								<div
-									className="absolute inset-0 flex items-center justify-center pointer-events-none"
-									aria-hidden="true"
-								>
-									<p className="text-[#D15F93] text-xl font-bold opacity-30 rotate-[-20deg]">
-										Twinkle and Trend BD
-									</p>
-								</div>
 								<div
 									className="hidden md:flex absolute bottom-3 left-1/2 -translate-x-1/2 bg-black/40 text-white text-xs px-3 py-1 rounded-full items-center gap-1.5 pointer-events-none"
 									aria-hidden="true"
@@ -556,7 +524,7 @@ Please confirm my order!
 										onContextMenu={(e) => e.preventDefault()}
 									>
 										<img
-											src={cldWebp(img, 200)}
+											src={img}
 											alt={`${displayName} ${i + 1}`}
 											draggable={false}
 											loading="lazy"
@@ -578,7 +546,7 @@ Please confirm my order!
 							onContextMenu={(e) => e.preventDefault()}
 						>
 							<img
-								src={cldWebp(currentImage, 600)}
+								src={currentImage}
 								alt={displayName}
 								loading="eager"
 								fetchPriority="high"
@@ -587,14 +555,6 @@ Please confirm my order!
 								width="300"
 								height="375"
 							/>
-							<div
-								className="absolute inset-0 flex items-center justify-center pointer-events-none"
-								aria-hidden="true"
-							>
-								<p className="text-[#D15F93] text-xl font-bold opacity-30 rotate-[-20deg]">
-									Twinkle and Trend BD
-								</p>
-							</div>
 							<button
 								onClick={() => setZoomOpen(true)}
 								className="absolute bottom-3 right-3 bg-white/90 backdrop-blur-sm text-gray-700 rounded-full px-3 py-1.5 text-xs font-semibold shadow-lg flex items-center gap-1.5 z-10"
@@ -629,7 +589,7 @@ Please confirm my order!
 										onContextMenu={(e) => e.preventDefault()}
 									>
 										<img
-											src={cldWebp(img, 120)}
+											src={img}
 											alt={`${displayName} ${i + 1}`}
 											draggable={false}
 											loading="lazy"
