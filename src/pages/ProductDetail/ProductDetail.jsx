@@ -405,7 +405,6 @@ const ProductDetail = () => {
 	const handleAddToCart = () => {
 		addToCart(product, selectedVariant, quantity, selectedSize);
 		setAddedToCart(true);
-		setTimeout(() => setAddedToCart(false), 2000);
 	};
 
 	// WhatsApp message — size ও include
@@ -820,27 +819,29 @@ Please confirm my order!
 								)}
 							</button>
 
-							{/* ✅ View Cart (Buy Now এর জায়গায়) */}
-							<Link
-								to="/cart"
-								className="flex-1 py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 bg-[#E771A3] text-white hover:bg-[#d15f93] transition-colors"
-							>
-								<svg
-									className="w-4 h-4"
-									fill="none"
-									stroke="currentColor"
-									strokeWidth={2}
-									viewBox="0 0 24 24"
-									aria-hidden="true"
+							{/* View Cart appears after a successful add */}
+							{addedToCart && (
+								<Link
+									to="/cart"
+									className="flex-1 py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 bg-[#E771A3] text-white hover:bg-[#d15f93] transition-colors"
 								>
-									<path
-										strokeLinecap="round"
-										strokeLinejoin="round"
-										d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"
-									/>
-								</svg>
-								View Cart
-							</Link>
+									<svg
+										className="w-4 h-4"
+										fill="none"
+										stroke="currentColor"
+										strokeWidth={2}
+										viewBox="0 0 24 24"
+										aria-hidden="true"
+									>
+										<path
+											strokeLinecap="round"
+											strokeLinejoin="round"
+											d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"
+										/>
+									</svg>
+									View Cart
+								</Link>
+							)}
 						</div>
 
 						{/* Buy Now on WhatsApp */}
