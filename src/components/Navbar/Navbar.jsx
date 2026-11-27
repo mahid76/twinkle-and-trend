@@ -112,6 +112,7 @@ const Navbar = () => {
                         <SearchBar
                             searchQuery={searchQuery}
                             setSearchQuery={setSearchQuery}
+							setShowSuggestions={setShowSuggestions}
                             showSuggestions={showSuggestions}
                             searchResults={searchResults}
                             handleSearch={handleSearch}
