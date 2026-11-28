@@ -16,16 +16,13 @@ export const CATEGORY_LABELS = {
 
 const ProductsHome = () => {
   const [visibleCount, setVisibleCount] = useState(4);
-  const [addedMap, setAddedMap]         = useState({});
-  const { addToCart }                   = useCart();
+  const { addToCart, isInCart }         = useCart();
   const { toggleWishlist, isInWishlist } = useWishlist();
 
   const visibleProducts = products.slice(0, visibleCount);
 
   const handleAddToCart = useCallback((product) => {
     addToCart(product, product.variants?.[0] ?? null, 1);
-    setAddedMap((prev) => ({ ...prev, [product.id]: true }));
-    setTimeout(() => setAddedMap((prev) => ({ ...prev, [product.id]: false })), 2000);
   }, [addToCart]);
 
   const handleWishlist = useCallback((product) => {
@@ -47,7 +44,7 @@ const ProductsHome = () => {
               key={product.id}
               product={product}
               priority={idx < 4}
-              isAdded={addedMap[product.id] ?? false}
+              isAdded={isInCart(product, product.variants?.[0] ?? null)}
               wishlisted={isInWishlist(product.id)}
               onAddToCart={handleAddToCart}
               onWishlist={handleWishlist}

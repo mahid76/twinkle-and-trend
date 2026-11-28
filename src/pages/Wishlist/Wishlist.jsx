@@ -1,12 +1,13 @@
 // src/pages/Wishlist/Wishlist.jsx
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import Container from "../../components/layout/Container";
 import { useCart } from "../../context/CartContext";
 import { useWishlist } from "../../context/WishlistContext";
 
 const Wishlist = () => {
 	const { wishlistItems, removeFromWishlist } = useWishlist();
-	const { addToCart } = useCart();
+	const navigate = useNavigate();
+	const { addToCart, isInCart } = useCart();
 
 	if (wishlistItems.length === 0) {
 		return (
@@ -91,7 +92,7 @@ const Wishlist = () => {
 									)}
 								</div>
 								<button
-									onClick={() =>
+									onClick={() => {
 										addToCart(
 											{
 												id: item.productId,
@@ -103,12 +104,20 @@ const Wishlist = () => {
 											},
 											null,
 											1,
-										)
-									}
+										);
+									}}
 									className="w-full bg-[#C2185B] text-white py-2 rounded-lg text-sm font-medium hover:bg-[#A01645] transition-colors"
 								>
 									Add to Cart
 								</button>
+								{isInCart({ id: item.productId }) && (
+									<button
+										onClick={() => navigate("/cart")}
+										className="w-full mt-2 bg-green-500 text-white py-2 rounded-lg text-sm font-medium hover:bg-green-600 transition-colors"
+									>
+										Check the cart
+									</button>
+								)}
 							</div>
 						</div>
 					))}

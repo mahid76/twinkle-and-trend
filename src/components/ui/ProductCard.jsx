@@ -16,7 +16,7 @@
  */
 
 import { memo } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { getDiscountPercentage } from "../../data/products";
 import OptimizedImage from "./OptimizedImage";
 
@@ -92,6 +92,7 @@ const ProductCard = memo(
 		onWishlist,
 		categoryLabel,
 	}) => {
+		const navigate = useNavigate();
 		const hasOffer = product.offerPrice && product.offerPrice < product.price;
 		const discount = hasOffer
 			? getDiscountPercentage(product.price, product.offerPrice)
@@ -234,7 +235,7 @@ const ProductCard = memo(
 					</div>
 
 					{/* Add to cart — pushed to bottom */}
-					<div className="mt-auto">
+					<div className={isAdded ? "mt-auto space-y-2" : "mt-auto"}>
 						<button
 							onClick={(e) => {
 								e.preventDefault();
@@ -246,28 +247,27 @@ const ProductCard = memo(
 									? "Cart এ যোগ হয়েছে"
 									: `${product.name} cart এ যোগ করুন`
 							}
-							className={`
+							className="
               w-full px-3 py-2 rounded-md text-sm font-medium
               transition-all duration-300
               flex items-center justify-center gap-1.5
               disabled:opacity-50 disabled:cursor-not-allowed
-              ${
-								isAdded
-									? "bg-green-500 text-white"
-									: "bg-[#BE3F7A] text-white hover:bg-[#9B2F62]"
-							}
-            `}
+								bg-[#BE3F7A] text-white hover:bg-[#9B2F62]
+            "
 						>
-							{isAdded ? (
-								<>
-									<CheckIcon /> Added!
-								</>
-							) : (
-								<>
-									<CartIcon /> Add to Cart
-								</>
-							)}
+							<CartIcon /> Add to Cart
 						</button>
+						{isAdded && (
+							<button
+								onClick={(e) => {
+									e.preventDefault();
+									navigate("/cart");
+								}}
+								className="w-full px-3 py-2 rounded-md bg-green-500 text-white text-sm font-medium hover:bg-green-600 transition-colors flex items-center justify-center gap-1.5"
+							>
+								<CheckIcon /> Check the cart
+							</button>
+						)}
 					</div>
 				</div>
 			</Link>

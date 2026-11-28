@@ -5,7 +5,7 @@
 // ✅ Mobile: 2 cards per view — smaller & cleaner
 
 import { useState, useCallback, useEffect, useRef } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import Container from "../../components/layout/Container";
 import { useCart } from "../../context/CartContext";
 import { getDiscountPercentage, products } from "../../data/products";
@@ -22,7 +22,6 @@ const OfferHome = () => {
 		(p) => p.offerPrice && p.offerPrice < p.price,
 	);
 
-	const [addedMap, setAddedMap] = useState({});
 	const [activeIndex, setActiveIndex] = useState(0);
 	const [slidesPerView, setSlidesPerView] = useState(getSlidesPerView);
 	const [animating, setAnimating] = useState(true);
@@ -30,7 +29,8 @@ const OfferHome = () => {
 
 	const intervalRef = useRef(null);
 	const snapTimerRef = useRef(null);
-	const { addToCart } = useCart();
+	const navigate = useNavigate();
+	const { addToCart, isInCart } = useCart();
 
 	useEffect(() => {
 		const mqs = [
@@ -85,11 +85,6 @@ const OfferHome = () => {
 	const handleAddToCart = (e, product) => {
 		e.preventDefault();
 		addToCart(product, product.variants?.[0] ?? null, 1);
-		setAddedMap((prev) => ({ ...prev, [product.id]: true }));
-		setTimeout(
-			() => setAddedMap((prev) => ({ ...prev, [product.id]: false })),
-			2000,
-		);
 	};
 
 	if (filteredProducts.length === 0) return null;
@@ -133,7 +128,10 @@ const OfferHome = () => {
 						>
 							{extendedProducts.map((product, i) => {
 								const discount = getDiscountPercentage(product.price, product.offerPrice);
-								const isAdded = addedMap[product.id];
+								const isAdded = isInCart(
+									product,
+									product.variants?.[0] ?? null,
+								);
 
 								return (
 									<div
@@ -181,30 +179,33 @@ const OfferHome = () => {
 														৳{product.price}
 													</span>
 												</div>
-												<button
-													onClick={(e) => handleAddToCart(e, product)}
-													disabled={product.stock === 0}
-													aria-label={isAdded ? "Cart এ যোগ হয়েছে" : `${product.name} cart এ যোগ করুন`}
-													className={`mt-1.5 sm:mt-2 w-full py-1 sm:py-1.5 rounded-lg font-semibold text-[10px] sm:text-sm transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-1 sm:gap-1.5 ${
-														isAdded ? "bg-green-500 text-white" : "bg-[#BE3F7A] text-white hover:bg-[#9B2F62]"
-													}`}
-												>
-													{isAdded ? (
-														<>
+												<div className="mt-1.5 sm:mt-2 space-y-1.5">
+													<button
+														onClick={(e) => handleAddToCart(e, product)}
+														disabled={product.stock === 0}
+														aria-label={`${product.name} cart এ যোগ করুন`}
+														className="w-full py-1 sm:py-1.5 rounded-lg font-semibold text-[10px] sm:text-sm transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-1 sm:gap-1.5 bg-[#BE3F7A] text-white hover:bg-[#9B2F62]"
+													>
+														<svg className="w-3 h-3 hidden sm:block" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24" aria-hidden="true">
+															<path strokeLinecap="round" strokeLinejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+														</svg>
+														Add to Cart
+													</button>
+													{isAdded && (
+														<button
+															onClick={(e) => {
+																e.preventDefault();
+																navigate("/cart");
+															}}
+															className="w-full py-1 sm:py-1.5 rounded-lg font-semibold text-[10px] sm:text-sm transition-colors flex items-center justify-center gap-1 sm:gap-1.5 bg-green-500 text-white hover:bg-green-600"
+														>
 															<svg className="w-3 h-3" fill="none" stroke="currentColor" strokeWidth={2.5} viewBox="0 0 24 24" aria-hidden="true">
 																<path d="M5 13l4 4L19 7" strokeLinecap="round" strokeLinejoin="round" />
 															</svg>
-															Added!
-														</>
-													) : (
-														<>
-															<svg className="w-3 h-3 hidden sm:block" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24" aria-hidden="true">
-																<path strokeLinecap="round" strokeLinejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
-															</svg>
-															Add to Cart
-														</>
+															Check the cart
+														</button>
 													)}
-												</button>
+												</div>
 											</div>
 										</div>
 									</div>

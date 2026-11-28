@@ -3,25 +3,32 @@ import { createContext, useContext, useEffect, useState } from "react";
 const CartContext = createContext();
 
 export const CartProvider = ({ children }) => {
-	const [cartItems, setCartItems] = useState([]);
-
-	useEffect(() => {
+	const [cartItems, setCartItems] = useState(() => {
 		try {
 			const saved = localStorage.getItem("tt_cart");
-			setCartItems(saved ? JSON.parse(saved) : []);
+			return saved ? JSON.parse(saved) : [];
 		} catch {
-			setCartItems([]);
+			return [];
 		}
-	}, []);
+	});
 
 	useEffect(() => {
 		localStorage.setItem("tt_cart", JSON.stringify(cartItems));
 	}, [cartItems]);
 
-	const addToCart = (product, variant = null, quantity = 1, size = null) => {
+	const getCartId = (product, variant = null, size = null) => {
 		const colorPart = variant?.color ? `-${variant.color}` : "";
 		const sizePart = size?.label ? `-${size.label}` : "";
-		const cartId = `${product.id}${colorPart}${sizePart}`;
+		return `${product.id}${colorPart}${sizePart}`;
+	};
+
+	const isInCart = (product, variant = null, size = null) =>
+		cartItems.some(
+			(item) => item.cartId === getCartId(product, variant, size),
+		);
+
+	const addToCart = (product, variant = null, quantity = 1, size = null) => {
+		const cartId = getCartId(product, variant, size);
 
 		setCartItems((prev) => {
 			const existing = prev.find((item) => item.cartId === cartId);
@@ -110,6 +117,7 @@ export const CartProvider = ({ children }) => {
 				updateQuantity,
 				removeFromCart,
 				clearCart,
+				isInCart,
 				cartCount,
 				cartTotal,
 			}}

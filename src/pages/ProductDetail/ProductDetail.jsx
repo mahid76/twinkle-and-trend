@@ -1,6 +1,6 @@
 // src/pages/ProductDetail/ProductDetail.jsx
 import { useEffect, useRef, useState } from "react";
-import { Link, useParams, useSearchParams } from "react-router-dom";
+import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import Container from "../../components/layout/Container";
 import { useCart } from "../../context/CartContext";
 import { useWishlist } from "../../context/WishlistContext";
@@ -290,9 +290,8 @@ const ProductDetail = () => {
 	const [activeImage, setActiveImage] = useState(0);
 	const [zoomOpen, setZoomOpen] = useState(false);
 	const [quantity, setQuantity] = useState(1);
-	const [addedToCart, setAddedToCart] = useState(false);
-
-	const { addToCart } = useCart();
+	const navigate = useNavigate();
+	const { addToCart, isInCart } = useCart();
 	const { toggleWishlist, isInWishlist } = useWishlist();
 
 	// ✅ Synchronous lookup — no async, no loading state
@@ -307,7 +306,6 @@ const ProductDetail = () => {
 		setProduct(found);
 		setActiveImage(0);
 		setQuantity(1);
-		setAddedToCart(false);
 
 		// Variant
 		const colorParam = searchParams.get("color");
@@ -381,6 +379,7 @@ const ProductDetail = () => {
 		selectedSize?.stock ?? selectedVariant?.stock ?? product.stock ?? 0;
 	const totalAmount = displayPrice * quantity;
 	const wishlisted = isInWishlist(product.id);
+	const addedToCart = isInCart(product, selectedVariant, selectedSize);
 
 	// ─── Handlers ───────────────────────────────────────────────────────────────
 	const handleVariantChange = (v) => {
@@ -404,7 +403,6 @@ const ProductDetail = () => {
 	// ✅ size → CartContext addToCart এ pass হচ্ছে
 	const handleAddToCart = () => {
 		addToCart(product, selectedVariant, quantity, selectedSize);
-		setAddedToCart(true);
 	};
 
 	// WhatsApp message — size ও include
@@ -774,73 +772,45 @@ Please confirm my order!
 							<button
 								onClick={handleAddToCart}
 								disabled={activeStock === 0}
-								className={`flex-1 py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 transition-all border-2 disabled:opacity-50 disabled:cursor-not-allowed ${
-									addedToCart
-										? "bg-green-500 border-green-500 text-white"
-										: "bg-white border-[#E771A3] text-[#E771A3] hover:bg-[#E771A3] hover:text-white"
-								}`}
+								className="flex-1 py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 transition-all border-2 bg-white border-[#E771A3] text-[#E771A3] hover:bg-[#E771A3] hover:text-white disabled:opacity-50 disabled:cursor-not-allowed"
 							>
-								{addedToCart ? (
-									<>
-										<svg
-											className="w-4 h-4"
-											fill="none"
-											stroke="currentColor"
-											strokeWidth={2.5}
-											viewBox="0 0 24 24"
-											aria-hidden="true"
-										>
-											<path
-												d="M5 13l4 4L19 7"
-												strokeLinecap="round"
-												strokeLinejoin="round"
-											/>
-										</svg>
-										Added!
-									</>
-								) : (
-									<>
-										<svg
-											className="w-4 h-4"
-											fill="none"
-											stroke="currentColor"
-											strokeWidth={2}
-											viewBox="0 0 24 24"
-											aria-hidden="true"
-										>
-											<path
-												strokeLinecap="round"
-												strokeLinejoin="round"
-												d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"
-											/>
-										</svg>
-										Add to Cart
-									</>
-								)}
+								<svg
+									className="w-4 h-4"
+									fill="none"
+									stroke="currentColor"
+									strokeWidth={2}
+									viewBox="0 0 24 24"
+									aria-hidden="true"
+								>
+									<path
+										strokeLinecap="round"
+										strokeLinejoin="round"
+										d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"
+									/>
+								</svg>
+								Add to Cart
 							</button>
-
-							{/* View Cart appears after a successful add */}
 							{addedToCart && (
-								<Link
-									to="/cart"
-									className="flex-1 py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 bg-[#E771A3] text-white hover:bg-[#d15f93] transition-colors"
+								<button
+									onClick={() => navigate("/cart")}
+									className="flex-1 py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2 transition-colors bg-green-500 border-2 border-green-500 text-white hover:bg-green-600"
 								>
 									<svg
 										className="w-4 h-4"
 										fill="none"
 										stroke="currentColor"
-										strokeWidth={2}
+										strokeWidth={2.5}
 										viewBox="0 0 24 24"
 										aria-hidden="true"
 									>
 										<path
+											d="M5 13l4 4L19 7"
 											strokeLinecap="round"
 											strokeLinejoin="round"
-											d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"
 										/>
 									</svg>
-									View Cart
-								</Link>
+									Check the cart
+								</button>
 							)}
 						</div>
 

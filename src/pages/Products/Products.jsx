@@ -1,6 +1,6 @@
 // src/pages/Products/Products.jsx
 import { useEffect, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import Container from "../../components/layout/Container";
 import { categories as navCategories } from "../../components/Navbar/Categories";
 import { useCart } from "../../context/CartContext";
@@ -25,10 +25,10 @@ const Products = () => {
 	const [selectedCategory, setSelectedCategory] = useState("");
 	const [sortBy, setSortBy] = useState("default");
 	const [currentPage, setCurrentPage] = useState(1);
-	const [addedMap, setAddedMap] = useState({});
 	const [loading, setLoading] = useState(true);
 	const itemsPerPage = 12;
-	const { addToCart } = useCart();
+	const navigate = useNavigate();
+	const { addToCart, isInCart } = useCart();
 	const { toggleWishlist, isInWishlist } = useWishlist();
 
 	useEffect(() => {
@@ -91,11 +91,6 @@ const Products = () => {
 	const handleAddToCart = (e, product) => {
 		e.preventDefault();
 		addToCart(product, product.variants?.[0] ?? null, 1);
-		setAddedMap((prev) => ({ ...prev, [product.id]: true }));
-		setTimeout(
-			() => setAddedMap((prev) => ({ ...prev, [product.id]: false })),
-			2000,
-		);
 	};
 
 	const handleWishlist = (e, product) => {
@@ -240,7 +235,10 @@ const Products = () => {
 								const discount = hasOffer
 									? getDiscountPercentage(product.price, product.offerPrice)
 									: 0;
-								const isAdded = addedMap[product.id];
+								const isAdded = isInCart(
+									product,
+									product.variants?.[0] ?? null,
+								);
 								const wishlisted = isInWishlist(product.id);
 
 								return (
@@ -339,10 +337,26 @@ const Products = () => {
 													</p>
 												)}
 											</div>
+											{isAdded && (
+												<button
+													onClick={(e) => handleAddToCart(e, product)}
+													disabled={product.stock === 0}
+													className="mt-auto w-full px-4 py-2 rounded-md bg-[#BE3F7A] text-white hover:bg-[#9B2F62] transition-all duration-300 font-medium text-sm disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+												>
+													Add to Cart
+												</button>
+											)}
 											<button
-												onClick={(e) => handleAddToCart(e, product)}
+												onClick={(e) => {
+													if (isAdded) {
+														e.preventDefault();
+														navigate("/cart");
+														return;
+													}
+													handleAddToCart(e, product);
+												}}
 												disabled={product.stock === 0}
-												className={`mt-auto w-full px-4 py-2 rounded-md transition-all duration-300 font-medium text-sm disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 ${
+												className={`${isAdded ? "" : "mt-auto"} w-full px-4 py-2 rounded-md transition-all duration-300 font-medium text-sm disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 ${
 													isAdded
 														? "bg-green-500 text-white"
 														: "bg-[#BE3F7A] text-white hover:bg-[#9B2F62]"
@@ -363,7 +377,7 @@ const Products = () => {
 																strokeLinejoin="round"
 															/>
 														</svg>
-														Added!
+															Check the cart
 													</>
 												) : (
 													<>

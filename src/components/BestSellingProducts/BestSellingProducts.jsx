@@ -5,7 +5,7 @@
 // ✅ Mobile: 2 cards per view
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { useCart } from "../../context/CartContext";
 import { useWishlist } from "../../context/WishlistContext";
 import { getBestSellers } from "../../data/products";
@@ -24,7 +24,6 @@ const BestSellingProducts = () => {
 	// avoids useEffect 2-render cycle (loading spinner→carousel height shift = CLS)
 	const [products] = useState(() => getBestSellers());
 
-	const [addedMap, setAddedMap] = useState({});
 	const [activeIndex, setActiveIndex] = useState(0);
 	const [slidesPerView, setSlidesPerView] = useState(getSlidesPerView);
 	const [animating, setAnimating] = useState(true);
@@ -33,7 +32,8 @@ const BestSellingProducts = () => {
 	const intervalRef = useRef(null);
 	const snapTimerRef = useRef(null);
 
-	const { addToCart } = useCart();
+	const navigate = useNavigate();
+	const { addToCart, isInCart } = useCart();
 	const { toggleWishlist, isInWishlist } = useWishlist();
 
 	useEffect(() => {
@@ -97,11 +97,6 @@ const BestSellingProducts = () => {
 	const handleAddToCart = (e, product) => {
 		e.preventDefault();
 		addToCart(product, product.variants?.[0] ?? null, 1);
-		setAddedMap((prev) => ({ ...prev, [product.id]: true }));
-		setTimeout(
-			() => setAddedMap((prev) => ({ ...prev, [product.id]: false })),
-			2000,
-		);
 	};
 
 	const handleWishlist = (e, product) => {
@@ -146,7 +141,10 @@ const BestSellingProducts = () => {
 					}}
 				>
 					{extendedProducts.map((product, i) => {
-						const isAdded = addedMap[product.id];
+						const isAdded = isInCart(
+							product,
+							product.variants?.[0] ?? null,
+						);
 						const wishlisted = isInWishlist(product.id);
 						return (
 							<div
@@ -246,22 +244,37 @@ const BestSellingProducts = () => {
 													Rating: {product.rating} out of 5
 												</span>
 											</div>
-											<button
-												onClick={(e) => handleAddToCart(e, product)}
-												disabled={product.stock === 0}
-												aria-label={
-													isAdded
-														? `${product.name} cart এ যোগ হয়েছে`
-														: `${product.name} cart এ যোগ করুন`
-												}
-												className={`mt-1.5 sm:mt-3 w-full py-1.5 sm:py-2.5 rounded-lg font-medium transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-1.5 text-[11px] sm:text-sm ${
-													isAdded
-														? "bg-green-500 text-white"
-														: "bg-[#BE3F7A] text-white hover:bg-[#9B2F62]"
-												}`}
-											>
-												{isAdded ? (
-													<>
+											<div className="mt-1.5 sm:mt-3 space-y-1.5 sm:space-y-2">
+												<button
+													onClick={(e) => handleAddToCart(e, product)}
+													disabled={product.stock === 0}
+													aria-label={`${product.name} cart এ যোগ করুন`}
+													className="w-full py-1.5 sm:py-2.5 rounded-lg font-medium transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-1.5 text-[11px] sm:text-sm bg-[#BE3F7A] text-white hover:bg-[#9B2F62]"
+												>
+													<svg
+														className="w-3.5 h-3.5 hidden sm:block"
+														fill="none"
+														stroke="currentColor"
+														strokeWidth={2}
+														viewBox="0 0 24 24"
+														aria-hidden="true"
+													>
+														<path
+															strokeLinecap="round"
+															strokeLinejoin="round"
+															d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"
+														/>
+													</svg>
+													Add to Cart
+												</button>
+												{isAdded && (
+													<button
+														onClick={(e) => {
+															e.preventDefault();
+															navigate("/cart");
+														}}
+														className="w-full py-1.5 sm:py-2.5 rounded-lg font-medium transition-colors flex items-center justify-center gap-1.5 text-[11px] sm:text-sm bg-green-500 text-white hover:bg-green-600"
+													>
 														<svg
 															className="w-3.5 h-3.5"
 															fill="none"
@@ -276,28 +289,10 @@ const BestSellingProducts = () => {
 																strokeLinejoin="round"
 															/>
 														</svg>
-														Added!
-													</>
-												) : (
-													<>
-														<svg
-															className="w-3.5 h-3.5 hidden sm:block"
-															fill="none"
-															stroke="currentColor"
-															strokeWidth={2}
-															viewBox="0 0 24 24"
-															aria-hidden="true"
-														>
-															<path
-																strokeLinecap="round"
-																strokeLinejoin="round"
-																d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"
-															/>
-														</svg>
-														Add to Cart
-													</>
+														Check the cart
+													</button>
 												)}
-											</button>
+											</div>
 										</div>
 									</div>
 								</Link>
